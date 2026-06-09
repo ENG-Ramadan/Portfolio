@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ramadan Ahmed Elgbaly — Front-End Developer</title>
+  <meta name="description" content="Front-End Developer & Computer Engineering student. HTML, CSS, Tailwind, JavaScript." />
+
+  <!-- Local Tailwind build — works offline, no CDN needed -->
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    @keyframes fadeUp {
+      0%   { opacity: 0; transform: translateY(16px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    html { -webkit-font-smoothing: antialiased; }
+    /* Fallback so the page is readable even if the Tailwind CDN is blocked */
+    body {
+      color: #e2e8f0;
+      font-family: 'Inter', system-ui, sans-serif;
+      background:
+        radial-gradient(60rem 60rem at 80% -10%, rgba(91,140,255,.10), transparent 60%),
+        radial-gradient(50rem 50rem at -10% 20%, rgba(91,140,255,.06), transparent 55%),
+        #0c0f17;
+    }
+    /* Only hide for the reveal animation when JS is active.
+       Without JS (or if the observer never fires) everything stays visible. */
+    .js .reveal { opacity: 0; }
+    .js .reveal.in { animation: fadeUp .7s cubic-bezier(.22,1,.36,1) both; }
+    ::selection { background: rgba(91,140,255,.35); }
+  </style>
+
+  <!-- Mark JS as available; the reveal animation only hides content when this runs -->
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body class="font-sans text-slate-200 antialiased">
+
+  <!-- NAV -->
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-line/60 bg-ink/70 backdrop-blur-md">
+    <nav class="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+      <a href="#home" class="font-display text-lg font-700 tracking-tight text-white">
+        Ramadan<span class="text-accent">.</span>
+      </a>
+      <div class="hidden gap-8 text-sm text-mute sm:flex">
+        <a href="#about"    class="transition hover:text-white">About</a>
+        <a href="#skills"   class="transition hover:text-white">Skills</a>
+        <a href="#projects" class="transition hover:text-white">Projects</a>
+        <a href="#contact"  class="transition hover:text-white">Contact</a>
+      </div>
+      <a href="#contact" class="rounded-full border border-line bg-panel px-4 py-1.5 text-sm font-500 text-white transition hover:border-accent hover:text-accent">
+        Get in touch
+      </a>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-5xl px-6">
+
+    <!-- HERO -->
+    <section id="home" class="flex min-h-screen flex-col justify-center pt-24">
+      <p class="reveal mb-5 inline-flex w-fit items-center gap-2 rounded-full border border-line bg-panel px-3 py-1 text-xs text-mute">
+        <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+        Available for internships & junior roles
+      </p>
+      <h1 class="reveal font-display text-4xl font-700 leading-[1.05] tracking-tight text-white sm:text-6xl">
+        Front-End Developer<br />
+        building <span class="text-accent">clean, responsive</span> web.
+      </h1>
+      <p class="reveal mt-6 max-w-xl text-base leading-relaxed text-mute sm:text-lg">
+        I'm Ramadan Ahmed Elgbaly — a Computer Engineering student crafting
+        user-friendly interfaces with HTML, CSS, Tailwind, and JavaScript.
+      </p>
+      <div class="reveal mt-9 flex flex-wrap gap-3">
+        <a href="#projects" class="rounded-full bg-accent px-6 py-3 text-sm font-600 text-white transition hover:opacity-90">
+          View my work
+        </a>
+        <a href="https://github.com/ENG-Ramadan" target="_blank" rel="noopener"
+           class="rounded-full border border-line bg-panel px-6 py-3 text-sm font-600 text-white transition hover:border-accent hover:text-accent">
+          GitHub ↗
+        </a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="border-t border-line/60 py-24">
+      <h2 class="reveal mb-3 font-display text-sm font-600 uppercase tracking-[0.2em] text-accent">About</h2>
+      <div class="grid gap-10 sm:grid-cols-3">
+        <p class="reveal sm:col-span-2 text-lg leading-relaxed text-slate-300">
+          Third-year Computer Engineering student at the Modern Academy for Engineering,
+          focused on front-end development. I care about clean layouts, accessibility,
+          and writing maintainable code. Currently deepening my JavaScript fundamentals
+          and growing into modern frameworks like React.
+        </p>
+        <ul class="reveal space-y-3 text-sm text-mute">
+          <li class="flex justify-between border-b border-line/60 pb-3">
+            <span>Location</span><span class="text-white">Egypt</span>
+          </li>
+          <li class="flex justify-between border-b border-line/60 pb-3">
+            <span>Focus</span><span class="text-white">Front-End</span>
+          </li>
+          <li class="flex justify-between border-b border-line/60 pb-3">
+            <span>Status</span><span class="text-white">3rd-year student</span>
+          </li>
+          <li class="flex justify-between">
+            <span>Languages</span><span class="text-white">AR · EN</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="border-t border-line/60 py-24">
+      <h2 class="reveal mb-10 font-display text-sm font-600 uppercase tracking-[0.2em] text-accent">Skills</h2>
+      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <!-- card -->
+        <div class="reveal rounded-2xl border border-line bg-panel p-6 transition hover:-translate-y-1 hover:border-accent/60">
+          <h3 class="mb-4 font-display text-base font-600 text-white">Languages</h3>
+          <ul class="space-y-2 text-sm text-mute">
+            <li>JavaScript (ES6+)</li><li>C++</li><li>Python</li><li>MATLAB</li>
+          </ul>
+        </div>
+        <div class="reveal rounded-2xl border border-line bg-panel p-6 transition hover:-translate-y-1 hover:border-accent/60">
+          <h3 class="mb-4 font-display text-base font-600 text-white">Front-End</h3>
+          <ul class="space-y-2 text-sm text-mute">
+            <li>HTML5</li><li>CSS3</li><li>Tailwind CSS</li><li>Responsive design</li>
+          </ul>
+        </div>
+        <div class="reveal rounded-2xl border border-line bg-panel p-6 transition hover:-translate-y-1 hover:border-accent/60">
+          <h3 class="mb-4 font-display text-base font-600 text-white">Concepts</h3>
+          <ul class="space-y-2 text-sm text-mute">
+            <li>Data Structures</li><li>Algorithms</li><li>OOP</li><li>DOM / REST</li>
+          </ul>
+        </div>
+        <div class="reveal rounded-2xl border border-line bg-panel p-6 transition hover:-translate-y-1 hover:border-accent/60">
+          <h3 class="mb-4 font-display text-base font-600 text-white">Tools</h3>
+          <ul class="space-y-2 text-sm text-mute">
+            <li>Git & GitHub</li><li>VS Code</li><li>npm</li><li>DevTools</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="border-t border-line/60 py-24">
+      <h2 class="reveal mb-10 font-display text-sm font-600 uppercase tracking-[0.2em] text-accent">Projects</h2>
+      <div class="grid gap-6 sm:grid-cols-2">
+
+        <!-- Project 1 -->
+        <article class="reveal group flex flex-col rounded-2xl border border-line bg-panel p-7 transition hover:-translate-y-1 hover:border-accent/60">
+          <div class="mb-4 flex items-center justify-between">
+            <a href="https://github.com/ENG-Ramadan/LogicGateSystem" target="_blank" rel="noopener"
+               class="text-xs text-mute transition group-hover:text-accent">Code ↗</a>
+          </div>
+          <h3 class="font-display text-xl font-600 text-white">Logic Gate Simulator</h3>
+          <p class="mt-3 flex-1 text-sm leading-relaxed text-mute">
+            Interactive digital logic simulator — AND, OR, NOT, NAND, NOR, XOR.
+            Toggle binary inputs and watch the output and live truth table update in real time.
+          </p>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="rounded-full border border-line px-2.5 py-1 text-xs text-mute">HTML</span>
+            <span class="rounded-full border border-line px-2.5 py-1 text-xs text-mute">CSS</span>
+            <span class="rounded-full border border-line px-2.5 py-1 text-xs text-mute">JavaScript</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="reveal group flex flex-col rounded-2xl border border-line bg-panel p-7 transition hover:-translate-y-1 hover:border-accent/60">
+          <div class="mb-4 flex items-center justify-between">
+            <a href="https://github.com/ENG-Ramadan/Nursery-DayCare" target="_blank" rel="noopener"
+               class="text-xs text-mute transition group-hover:text-accent">Code ↗</a>
+          </div>
+          <h3 class="font-display text-xl font-600 text-white">Modern Nursery — Day-Care</h3>
+          <p class="mt-3 flex-1 text-sm leading-relaxed text-mute">
+            Multi-page Arabic (RTL) website: home, login, registration, and a reservations
+            table. Built with semantic HTML and ARIA roles for better accessibility.
+          </p>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="rounded-full border border-line px-2.5 py-1 text-xs text-mute">HTML</span>
+            <span class="rounded-full border border-line px-2.5 py-1 text-xs text-mute">CSS</span>
+            <span class="rounded-full border border-line px-2.5 py-1 text-xs text-mute">JavaScript</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="border-t border-line/60 py-24">
+      <div class="reveal rounded-3xl border border-line bg-panel p-10 text-center sm:p-16">
+        <h2 class="font-display text-3xl font-700 tracking-tight text-white sm:text-4xl">
+          Let's build something together.
+        </h2>
+        <p class="mx-auto mt-4 max-w-md text-mute">
+          Open to internships and junior front-end opportunities. Reach out anytime.
+        </p>
+        <div class="mt-8 flex flex-wrap justify-center gap-3">
+          <a href="mailto:eng.ramadan.elgbaly@gmail.com"
+             class="rounded-full bg-accent px-6 py-3 text-sm font-600 text-white transition hover:opacity-90">
+            Email me
+          </a>
+          <a href="https://www.linkedin.com/in/ramadan-elgbaly-0a753a3ba" target="_blank" rel="noopener"
+             class="rounded-full border border-line px-6 py-3 text-sm font-600 text-white transition hover:border-accent hover:text-accent">
+            LinkedIn ↗
+          </a>
+          <a href="tel:+201141605353"
+             class="rounded-full border border-line px-6 py-3 text-sm font-600 text-white transition hover:border-accent hover:text-accent">
+            +20 114 160 5353
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-line/60 py-8">
+    <p class="text-center text-xs text-mute">
+      © <span id="year"></span> Ramadan Ahmed Elgbaly · Built with Tailwind CSS
+    </p>
+  </footer>
+
+  <script>
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Scroll reveal (with a hard fallback so nothing can stay hidden)
+    const reveals = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.12 });
+      reveals.forEach((el) => io.observe(el));
+      // Safety net: reveal everything shortly after load in case the observer never fires
+      window.addEventListener('load', () =>
+        setTimeout(() => reveals.forEach((el) => el.classList.add('in')), 600)
+      );
+    } else {
+      reveals.forEach((el) => el.classList.add('in'));
+    }
+  </script>
+</body>
+</html>
